@@ -226,7 +226,7 @@ def seletor(pagina, lang):
 
 
 def hreflang(pagina):
-    base = 'https://linnoff88-dev.github.io/arckhe-/'
+    base = 'https://linnoff88-dev.github.io/arckhe-produtos-era-ia/arckhe-/'
     alt = [(HTMLLANG[l], base + ('' if l == 'pt' else l + '/') + pagina.replace('index.html', '')) for l in ('pt', 'en', 'es')]
     alt.append(('x-default', alt[0][1]))
     return ''.join(f'<link rel="alternate" hreflang="{k}" href="{u}">' for k, u in alt)

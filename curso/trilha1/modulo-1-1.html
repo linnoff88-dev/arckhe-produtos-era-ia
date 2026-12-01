@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="produtos-era-ia">
@@ -41,7 +42,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -180,15 +181,15 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
 
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146, 64, 14, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(146, 64, 14, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(146, 64, 14, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(146, 64, 14, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(146, 64, 14, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(146, 64, 14, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
 
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-500\/20 { background-color: rgba(185, 28, 28, 0.12); }
@@ -200,15 +201,15 @@
     html:not(.dark) .hover\:bg-red-500\/10:hover { background-color: rgba(185, 28, 28, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-red-400 { color: #b91c1c; }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-    html:not(.dark) .text-amber-700 { color: #92400e; }
+    html:not(.dark) .text-amber-700 { color: #6C67BD; }
 
     /* Dark mode - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -237,10 +238,10 @@
     .ARCKHÉ-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
     .ARCKHÉ-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
     .ARCKHÉ-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
-    .ARCKHÉ-chip:hover { border-color: #FACC15; }
-    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
+    .ARCKHÉ-chip:hover { border-color: #6C67BD; }
+    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #6C67BD; color: #6C67BD; }
     html:not(.dark) .ARCKHÉ-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
-    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
+    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #6C67BD; color: #6C67BD; }
     /* Coluna do módulo: largura fixa do layout, independente da ordem em que o Tailwind CDN injeta o CSS */
     main.max-w-6xl.ARCKHÉ-prose { max-width: 72rem; }
     /* Code box */
@@ -248,7 +249,7 @@
     
   </style>
 
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-/curso/trilha1/modulo-1-1.html">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-produtos-era-ia/arckhe-/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-produtos-era-ia/arckhe-/en/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-produtos-era-ia/arckhe-/es/curso/trilha1/modulo-1-1.html"><link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-produtos-era-ia/arckhe-/curso/trilha1/modulo-1-1.html">
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -402,9 +403,9 @@
       <text x="78" y="175" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" transform="rotate(-90 78 175)">volume relativo</text>
       <path d="M90 262.5 L313.33333333333337 225 L536.6666666666667 145 L760 62.5" fill="none" stroke="#34d399" stroke-width="3" filter="url(#s1-glow)"/>
         <circle cx="90" cy="262.5" r="5" fill="#34d399"/><text x="90" y="250.5" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">15</text><circle cx="313.33333333333337" cy="225" r="5" fill="#34d399"/><text x="313.33333333333337" y="213" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">30</text><circle cx="536.6666666666667" cy="145" r="5" fill="#34d399"/><text x="536.6666666666667" y="133" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">62</text><circle cx="760" cy="62.5" r="5" fill="#34d399"/><text x="760" y="50.5" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">95</text>
-        <text x="766" y="66.5" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">Apps lançados</text><path d="M90 262.5 L313.33333333333337 255 L536.6666666666667 250 L760 245" fill="none" stroke="#38bdf8" stroke-width="3" filter="url(#s1-glow)"/>
-        <circle cx="90" cy="262.5" r="5" fill="#38bdf8"/><text x="90" y="250.5" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">15</text><circle cx="313.33333333333337" cy="255" r="5" fill="#38bdf8"/><text x="313.33333333333337" y="243" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">18</text><circle cx="536.6666666666667" cy="250" r="5" fill="#38bdf8"/><text x="536.6666666666667" y="238" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">20</text><circle cx="760" cy="245" r="5" fill="#38bdf8"/><text x="760" y="233" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">22</text>
-        <text x="766" y="249" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600">Atençêo disponível</text><text x="400" y="350" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-style="italic">Curva comparando o crescimento da quantidade de apps com o crescimento da atençêo disponível: os apps sobem muito mais rápido</text></svg>
+        <text x="766" y="66.5" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">Apps lançados</text><path d="M90 262.5 L313.33333333333337 255 L536.6666666666667 250 L760 245" fill="none" stroke="#697B93" stroke-width="3" filter="url(#s1-glow)"/>
+        <circle cx="90" cy="262.5" r="5" fill="#697B93"/><text x="90" y="250.5" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">15</text><circle cx="313.33333333333337" cy="255" r="5" fill="#697B93"/><text x="313.33333333333337" y="243" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">18</text><circle cx="536.6666666666667" cy="250" r="5" fill="#697B93"/><text x="536.6666666666667" y="238" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">20</text><circle cx="760" cy="245" r="5" fill="#697B93"/><text x="760" y="233" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">22</text>
+        <text x="766" y="249" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="600">Atençêo disponível</text><text x="400" y="350" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-style="italic">Curva comparando o crescimento da quantidade de apps com o crescimento da atençêo disponível: os apps sobem muito mais rápido</text></svg>
         <figcaption class="text-xs text-neutral-400 mt-3 px-1"><strong class="text-emerald-400">O que olhar:</strong> A linha dos apps dispara; a da atençêo quase nêo se mexe. A distância entre as duas é o tamanho do problema de quem lança hoje: mais concorrentes brigando pelo mesmo tempo das pessoas.</figcaption>
       </figure>
 
@@ -461,9 +462,9 @@
   </defs><rect width="800" height="300" fill="url(#s2-grid)"/>
       <rect x="40" y="30" width="330" height="240" rx="16" fill="#064e3b" stroke="#10b981" stroke-width="2" opacity="0.95"/>
       <text x="205" y="62" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="15" font-weight="800">MORRENDO</text>
-      <g class="wf-a"><circle cx="66" cy="96" r="4" fill="#34d399"/><text x="80" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Genérico, "para todos"</text></g><g class="wf-a"><circle cx="66" cy="130" r="4" fill="#34d399"/><text x="80" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Só organiza ou gera texto</text></g><g class="wf-a"><circle cx="66" cy="164" r="4" fill="#34d399"/><text x="80" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Resolvível num prompt</text></g><g class="wf-a"><circle cx="66" cy="198" r="4" fill="#34d399"/><text x="80" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Sem dados próprios</text></g><g class="wf-a"><circle cx="66" cy="232" r="4" fill="#34d399"/><text x="80" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Concorre com o chat grátis</text></g><rect x="430" y="30" width="330" height="240" rx="16" fill="#0e1b26" stroke="#38bdf8" stroke-width="2" opacity="0.95"/>
-      <text x="595" y="62" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="800">COM ESPAÇO</text>
-      <g class="wf-a"><circle cx="456" cy="96" r="4" fill="#38bdf8"/><text x="470" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nicho definido</text></g><g class="wf-a"><circle cx="456" cy="130" r="4" fill="#38bdf8"/><text x="470" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Dor frequente e cara</text></g><g class="wf-a"><circle cx="456" cy="164" r="4" fill="#38bdf8"/><text x="470" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Pipeline difícil de copiar</text></g><g class="wf-a"><circle cx="456" cy="198" r="4" fill="#38bdf8"/><text x="470" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Acumula dados valiosos</text></g><g class="wf-a"><circle cx="456" cy="232" r="4" fill="#38bdf8"/><text x="470" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Vive no fluxo do cliente</text></g>
+      <g class="wf-a"><circle cx="66" cy="96" r="4" fill="#34d399"/><text x="80" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Genérico, "para todos"</text></g><g class="wf-a"><circle cx="66" cy="130" r="4" fill="#34d399"/><text x="80" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Só organiza ou gera texto</text></g><g class="wf-a"><circle cx="66" cy="164" r="4" fill="#34d399"/><text x="80" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Resolvível num prompt</text></g><g class="wf-a"><circle cx="66" cy="198" r="4" fill="#34d399"/><text x="80" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Sem dados próprios</text></g><g class="wf-a"><circle cx="66" cy="232" r="4" fill="#34d399"/><text x="80" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Concorre com o chat grátis</text></g><rect x="430" y="30" width="330" height="240" rx="16" fill="#0e1b26" stroke="#697B93" stroke-width="2" opacity="0.95"/>
+      <text x="595" y="62" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="15" font-weight="800">COM ESPAÇO</text>
+      <g class="wf-a"><circle cx="456" cy="96" r="4" fill="#697B93"/><text x="470" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nicho definido</text></g><g class="wf-a"><circle cx="456" cy="130" r="4" fill="#697B93"/><text x="470" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Dor frequente e cara</text></g><g class="wf-a"><circle cx="456" cy="164" r="4" fill="#697B93"/><text x="470" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Pipeline difícil de copiar</text></g><g class="wf-a"><circle cx="456" cy="198" r="4" fill="#697B93"/><text x="470" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Acumula dados valiosos</text></g><g class="wf-a"><circle cx="456" cy="232" r="4" fill="#697B93"/><text x="470" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Vive no fluxo do cliente</text></g>
       <line x1="385" y1="138" x2="415" y2="138" stroke="#9ca3af" stroke-width="1.5"/><line x1="385" y1="146" x2="415" y2="146" stroke="#9ca3af" stroke-width="1.5"/>
       <text x="400" y="166" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5">onde está a brecha</text></svg>
         <figcaption class="text-xs text-neutral-400 mt-3 px-1"><strong class="text-emerald-400">O que olhar:</strong> A coluna da esquerda descreve o que o chat de IA já faz sozinho. A da direita descreve o que ele ainda nêo faz bem. Todo produto novo deveria se encaixar na direita em pelo menos três itens.</figcaption>
@@ -499,27 +500,27 @@
         <circle cx="58" cy="78" r="10" fill="#10b981"/><text x="58" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">1</text>
         <text x="81.14285714285714" y="104" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Ideia</text>
         <text x="81.14285714285714" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">o problema</text></g>
-        <path class="wf-flow" d="M124.28571428571429 102 L144.28571428571428 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="140.28571428571428,97 140.28571428571428,107 146.28571428571428,102" fill="#38bdf8"/><g class="wf-a"><rect x="146.28571428571428" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/>
-        <circle cx="164.28571428571428" cy="78" r="10" fill="#38bdf8"/><text x="164.28571428571428" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">2</text>
+        <path class="wf-flow" d="M124.28571428571429 102 L144.28571428571428 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="140.28571428571428,97 140.28571428571428,107 146.28571428571428,102" fill="#697B93"/><g class="wf-a"><rect x="146.28571428571428" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/>
+        <circle cx="164.28571428571428" cy="78" r="10" fill="#697B93"/><text x="164.28571428571428" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">2</text>
         <text x="187.42857142857142" y="104" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Validar</text>
         <text x="187.42857142857142" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">alguém quer?</text></g>
-        <path class="wf-flow" d="M230.57142857142856 102 L250.57142857142856 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="246.57142857142856,97 246.57142857142856,107 252.57142857142856,102" fill="#38bdf8"/><g class="wf-a"><rect x="252.57142857142858" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
+        <path class="wf-flow" d="M230.57142857142856 102 L250.57142857142856 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="246.57142857142856,97 246.57142857142856,107 252.57142857142856,102" fill="#697B93"/><g class="wf-a"><rect x="252.57142857142858" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
         <circle cx="270.57142857142856" cy="78" r="10" fill="#10b981"/><text x="270.57142857142856" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">3</text>
         <text x="293.7142857142857" y="104" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Protótipo</text>
         <text x="293.7142857142857" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">versêo tosca</text></g>
-        <path class="wf-flow" d="M336.8571428571429 102 L356.8571428571429 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="352.8571428571429,97 352.8571428571429,107 358.8571428571429,102" fill="#38bdf8"/><g class="wf-a"><rect x="358.8571428571429" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/>
-        <circle cx="376.8571428571429" cy="78" r="10" fill="#38bdf8"/><text x="376.8571428571429" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">4</text>
+        <path class="wf-flow" d="M336.8571428571429 102 L356.8571428571429 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="352.8571428571429,97 352.8571428571429,107 358.8571428571429,102" fill="#697B93"/><g class="wf-a"><rect x="358.8571428571429" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/>
+        <circle cx="376.8571428571429" cy="78" r="10" fill="#697B93"/><text x="376.8571428571429" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">4</text>
         <text x="400.00000000000006" y="104" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Marketing</text>
         <text x="400.00000000000006" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">quem fica</text><text x="400.00000000000006" y="134.5" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">sabendo</text></g>
-        <path class="wf-flow" d="M443.14285714285717 102 L463.14285714285717 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="459.14285714285717,97 459.14285714285717,107 465.14285714285717,102" fill="#38bdf8"/><g class="wf-a"><rect x="465.14285714285717" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
+        <path class="wf-flow" d="M443.14285714285717 102 L463.14285714285717 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="459.14285714285717,97 459.14285714285717,107 465.14285714285717,102" fill="#697B93"/><g class="wf-a"><rect x="465.14285714285717" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
         <circle cx="483.14285714285717" cy="78" r="10" fill="#10b981"/><text x="483.14285714285717" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">5</text>
         <text x="506.28571428571433" y="104" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Desenvolver</text>
         <text x="506.28571428571433" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">versêo real</text></g>
-        <path class="wf-flow" d="M549.4285714285714 102 L569.4285714285714 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="565.4285714285714,97 565.4285714285714,107 571.4285714285714,102" fill="#38bdf8"/><g class="wf-a"><rect x="571.4285714285714" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.8"/>
-        <circle cx="589.4285714285714" cy="78" r="10" fill="#38bdf8"/><text x="589.4285714285714" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">6</text>
+        <path class="wf-flow" d="M549.4285714285714 102 L569.4285714285714 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="565.4285714285714,97 565.4285714285714,107 571.4285714285714,102" fill="#697B93"/><g class="wf-a"><rect x="571.4285714285714" y="60" width="82.28571428571429" height="84" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="1.8"/>
+        <circle cx="589.4285714285714" cy="78" r="10" fill="#697B93"/><text x="589.4285714285714" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">6</text>
         <text x="612.5714285714286" y="104" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Lançar</text>
         <text x="612.5714285714286" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">abrir ao</text><text x="612.5714285714286" y="134.5" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">público</text></g>
-        <path class="wf-flow" d="M655.7142857142858 102 L675.7142857142858 102" stroke="#38bdf8" stroke-width="2" fill="none"/><polygon points="671.7142857142858,97 671.7142857142858,107 677.7142857142858,102" fill="#38bdf8"/><g class="wf-a"><rect x="677.7142857142858" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
+        <path class="wf-flow" d="M655.7142857142858 102 L675.7142857142858 102" stroke="#697B93" stroke-width="2" fill="none"/><polygon points="671.7142857142858,97 671.7142857142858,107 677.7142857142858,102" fill="#697B93"/><g class="wf-a"><rect x="677.7142857142858" y="60" width="82.28571428571429" height="84" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.8"/>
         <circle cx="695.7142857142858" cy="78" r="10" fill="#10b981"/><text x="695.7142857142858" y="82" text-anchor="middle" fill="#0b1220" font-family="Inter,sans-serif" font-size="11" font-weight="700">7</text>
         <text x="718.8571428571429" y="104" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10.5" font-weight="700">Melhorar</text>
         <text x="718.8571428571429" y="122" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">ouvir e</text><text x="718.8571428571429" y="134.5" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5" font-weight="400">ajustar</text></g>
@@ -673,7 +674,7 @@
     <pattern id="s5-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#10b981" opacity="0.14"/></pattern>
   </defs><rect width="800" height="340" fill="url(#s5-grid)"/><g ><rect x="100" y="40" width="600" height="52" rx="12" fill="#0e1b26" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="63" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="700">Produto</text>
-        <text x="400" y="81" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">o que construir e para quem</text></g><g ><rect x="140" y="110" width="520" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.6" opacity="0.95"/>
+        <text x="400" y="81" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">o que construir e para quem</text></g><g ><rect x="140" y="110" width="520" height="52" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="133" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="14" font-weight="700">Engenharia</text>
         <text x="400" y="151" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">construir de fato</text></g><g ><rect x="180" y="180" width="440" height="52" rx="12" fill="#0e1b26" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="203" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="700">Validaçêo e QA</text>
@@ -723,9 +724,9 @@
       <text x="78" y="175" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" transform="rotate(-90 78 175)">valor capturado</text>
       <path d="M90 225 L313.33333333333337 125 L536.6666666666667 87.5 L760 80" fill="none" stroke="#34d399" stroke-width="3" filter="url(#s6-glow)"/>
         <circle cx="90" cy="225" r="5" fill="#34d399"/><text x="90" y="213" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">30</text><circle cx="313.33333333333337" cy="125" r="5" fill="#34d399"/><text x="313.33333333333337" y="113" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">70</text><circle cx="536.6666666666667" cy="87.5" r="5" fill="#34d399"/><text x="536.6666666666667" y="75.5" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">85</text><circle cx="760" cy="80" r="5" fill="#34d399"/><text x="760" y="68" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="700">88</text>
-        <text x="766" y="84" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">Chegou cedo</text><path d="M90 300 L313.33333333333337 287.5 L536.6666666666667 250 L760 230" fill="none" stroke="#38bdf8" stroke-width="3" filter="url(#s6-glow)"/>
-        <circle cx="90" cy="300" r="5" fill="#38bdf8"/><text x="90" y="288" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">0</text><circle cx="313.33333333333337" cy="287.5" r="5" fill="#38bdf8"/><text x="313.33333333333337" y="275.5" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">5</text><circle cx="536.6666666666667" cy="250" r="5" fill="#38bdf8"/><text x="536.6666666666667" y="238" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">20</text><circle cx="760" cy="230" r="5" fill="#38bdf8"/><text x="760" y="218" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="700">28</text>
-        <text x="766" y="234" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="600">Chegou tarde</text><text x="400" y="350" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-style="italic">Curva do valor capturado por quem chega cedo contra quem chega tarde numa janela de oportunidade</text></svg>
+        <text x="766" y="84" fill="#34d399" font-family="Inter,sans-serif" font-size="11" font-weight="600">Chegou cedo</text><path d="M90 300 L313.33333333333337 287.5 L536.6666666666667 250 L760 230" fill="none" stroke="#697B93" stroke-width="3" filter="url(#s6-glow)"/>
+        <circle cx="90" cy="300" r="5" fill="#697B93"/><text x="90" y="288" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">0</text><circle cx="313.33333333333337" cy="287.5" r="5" fill="#697B93"/><text x="313.33333333333337" y="275.5" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">5</text><circle cx="536.6666666666667" cy="250" r="5" fill="#697B93"/><text x="536.6666666666667" y="238" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">20</text><circle cx="760" cy="230" r="5" fill="#697B93"/><text x="760" y="218" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="700">28</text>
+        <text x="766" y="234" fill="#697B93" font-family="Inter,sans-serif" font-size="11" font-weight="600">Chegou tarde</text><text x="400" y="350" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-style="italic">Curva do valor capturado por quem chega cedo contra quem chega tarde numa janela de oportunidade</text></svg>
         <figcaption class="text-xs text-neutral-400 mt-3 px-1"><strong class="text-emerald-400">O que olhar:</strong> Quem chega cedo sobe rápido e depois estabiliza; quem chega tarde disputa as sobras. A diferença nêo é de competência, é de calendário.</figcaption>
       </figure>
 
