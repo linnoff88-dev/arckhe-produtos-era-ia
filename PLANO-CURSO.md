@@ -1,6 +1,6 @@
 # Produtos na era da IA — plano do curso (formato ARCKHÉ v2)
 
-Base: transcriçêo em `~/projetos/output/produtos-era-ia/fonte/transcricao/transcript.txt` + texto do post em `fonte/post.md`.
+Base: transcriçêo em `~/projetos/output/arckhe-produtos-era-ia/fonte/transcricao/transcript.txt` + texto do post em `fonte/post.md`.
 
 **Regra editorial: NêO citar fontes.** Nada de nome do autor, Skool, "comunidade", earlyaidopters, "meu app/canal", biografia (Canadá etc.). Anedotas em 1ª pessoa viram exemplos neutros ("um fundador vendeu a empresa por nove dígitos pelos dados", "um empreendedor comprou um domínio de US$ 22..."). Ferramentas (PostHog, Hotjar, Sentry, CodeRabbit, 21st.dev, whatships, Awwwards, Mirofish, Claude Code, Codex, Gemini Flash, Reddit, TikTok) podem aparecer como exemplos. Modelos com nome de versêo futura: generalizar ("o modelo mais forte do momento"). Português do Brasil, frases diretas, sem hype. Conteúdo aprofundado com exemplos brasileiros quando couber.
 

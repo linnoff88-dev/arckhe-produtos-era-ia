@@ -1,8 +1,8 @@
 ï»¿# Produtos na era da IA ê¢â¬â saber o que vale a pena construir
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -38,6 +38,6 @@ Curso ARCKHÉ AI (formato v2, 3 trilhas, 9 mêÂ³dulos, 54 têÂ³picos, ~6
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
