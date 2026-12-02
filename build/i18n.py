@@ -41,7 +41,7 @@ HARD RULES
 - Text between &lt; and &gt; is a fill-in hint for the student: translate the words inside, keep the &lt; &gt;.
 - Some strings are complete prompts the student will paste into Claude Code or Codex: translate them fully and naturally,
   keep their structure, numbering, line breaks, slash commands (/product-feedback), file names and URLs.
-- Brand/product names stay: ARCKHÉ AI, ARCKHÉ.PRO, PRO, Claude, Claude Code, Codex, ChatGPT, Gemini, PostHog, Hotjar, Sentry,
+- Brand/product names stay: ARCKHÉ AI, ARCKHÉ AI, PRO, Claude, Claude Code, Codex, ChatGPT, Gemini, PostHog, Hotjar, Sentry,
   CodeRabbit, Reddit, TikTok, Instagram, Stripe, 21st.dev, whatships.com, Awwwards, Mirofish, Y Combinator, SaaS, MRR.
 - Keep established English startup terms natural in {nome}: vibe coding, moat, pattern interrupt, flywheel, onboarding, pitch.
 - Audience: adults who build products with AI (founders, freelancers, consultants). Plain, direct, adult language, short
