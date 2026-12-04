@@ -17,14 +17,14 @@ Curso ARCKHÉ AI (formato v2, 3 trilhas, 9 módulos, 54 tópicos, ~6,5 h) sobre 
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/cursos/304-produtos-na-era-da-ia-saber-o-que-vale-a-pena-construir/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/cursos/304-produtos-na-era-da-ia-saber-o-que-vale-a-pena-construir/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-produtos-era-ia/)
 <!-- /arckhe-backlink:v1 -->
